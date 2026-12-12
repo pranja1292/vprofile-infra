@@ -1,0 +1,19 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state and plan files
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Local variable overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Keep .terraform.lock.hcl tracked for reproducible provider selections.
